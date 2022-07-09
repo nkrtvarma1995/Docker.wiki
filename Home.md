@@ -18,11 +18,11 @@ Useful for the running containers from an image.
 
 --Normal mode
 
-Command: docker run <image-name>:version   
+Command: docker run image-name:version   
 
 --detach mode:  #helps to run the container in background and return cursor to CLI
 
-Command: docker run -d <image-name>:version   
+Command: docker run -d image-name:version   
 
 ## DOCKER PS: 
 
