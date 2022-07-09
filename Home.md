@@ -29,3 +29,10 @@ Command: docker run -d image-name:version
 list running containers information
 
 Command: docker ps
+
+
+## DOCKER STOP: 
+
+Useful for stopping the containers with container ID
+
+command:  docker stop container-id
