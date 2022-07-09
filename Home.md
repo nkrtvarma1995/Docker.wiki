@@ -11,16 +11,15 @@ Useful to see the images that are available locally
 Command: docker images
 
 ## DOCKER RUN: 
-Useful for the pull and run of the image inside a container
+Useful for the running containers from an image.
 
-Command: docker run :version
+--Normal mode
+Command: docker run <image-name>:version   
+
+--detach mode:  #helps to run the container in background and return cursor to CLI
+Command: docker run -d <image-name>:version   
 
 ## DOCKER PS: 
-Useful for the running containers information.
+list running containers information
 
 Command: docker ps
-
-## DOCKER RUN: 
-Useful for the running containers information.
-
-Command: docker run <image-name>
