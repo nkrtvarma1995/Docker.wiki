@@ -16,7 +16,7 @@ Command: docker images
 
 Useful for the running containers from an image.
 
---Normal mode
+--Normal mode  :  attached mode
 
 Command: docker run image-name:version   
 
